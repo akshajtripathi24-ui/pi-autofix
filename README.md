@@ -14,6 +14,8 @@ Describe a program (or paste buggy code), and Pi AutoFix:
 
 It's **100% free and private**. The AI runs on your own laptop with [Ollama](https://ollama.com), with no accounts and no API keys.
 
+**🌐 [Project page](https://akshajtripathi24-ui.github.io/pi-autofix/): watch real runs replayed in the real website, plant bugs yourself to see how test strength works, and try to break out of the sandbox, right in your browser.**
+
 ![Pi AutoFix showing a failed first attempt, the test errors, and the fixed code passing on attempt 2](docs/screenshot.png)
 
 ```
