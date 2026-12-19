@@ -45,7 +45,7 @@ Stage 1 supports **Python**. More languages, ESP32/Arduino hardware projects (co
 
 ## What you need
 
-- A **Raspberry Pi** (tested on a Pi 4 with 4GB, Raspberry Pi OS Bullseye) on your home Wi-Fi, with SSH working
+- A **Raspberry Pi** ([Raspberry Pi 4 ↗](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/); tested on a Pi 4 with 4GB, Raspberry Pi OS Bullseye) on your home Wi-Fi, with SSH working
 - A **laptop or desktop** on the same Wi-Fi to run the AI, ideally with **16 GB RAM** (8 GB works with the small model)
 - About **6 GB** of free space on the laptop for the AI models
 
