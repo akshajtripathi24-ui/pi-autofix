@@ -1,5 +1,7 @@
 # 🛠️ Pi AutoFix
 
+> ⚠️ **Honest note:** AutoFix doesn't work well yet, and I haven't worked on it much. Everything here is what I built so far. The code is public, so you can try it, but expect it to get things wrong.
+
 An AI coding helper that **tests its own code and keeps fixing it until every test passes**.
 
 Describe a program (or paste buggy code), and Pi AutoFix:
