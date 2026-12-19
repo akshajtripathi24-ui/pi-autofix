@@ -46,8 +46,11 @@ Stage 1 supports **Python**. More languages, ESP32/Arduino hardware projects (co
 ## What you need
 
 - A **Raspberry Pi** ([Raspberry Pi 4 ↗](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/); tested on a Pi 4 with 4GB, Raspberry Pi OS Bullseye) on your home Wi-Fi, with SSH working
+  - a **32GB microSD card** ([Raspberry Pi SD cards ↗](https://www.raspberrypi.com/products/sd-cards/)), the **official 15 W power supply** ([15 W power supply ↗](https://www.raspberrypi.com/products/type-c-power-supply/)), a **case with a fan** ([Pi 4 case with fan ↗](https://www.amazon.com/s?k=Raspberry+Pi+4+case+with+fan)), **heatsinks** ([Pi 4 heatsinks ↗](https://www.amazon.com/s?k=Raspberry+Pi+4+heatsink+set)) and a **micro-HDMI cable** ([Micro-HDMI cable ↗](https://www.raspberrypi.com/products/micro-hdmi-to-standard-hdmi-a-cable/))
 - A **laptop or desktop** on the same Wi-Fi to run the AI, ideally with **16 GB RAM** (8 GB works with the small model)
 - About **6 GB** of free space on the laptop for the AI models
+
+*Links: the official page for Raspberry Pi parts. The small parts are made by lots of brands, so those links are a store search: any brand works.*
 
 ## Part 1: Set up the AI on your laptop
 
